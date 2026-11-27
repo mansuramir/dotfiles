@@ -180,7 +180,7 @@ if [[ $platform == 'macos' ]]; then
 fi
 
 export GOPATH=$HOME/.go
-export PATH=$HOME.local/bin:$HOME/.go/bin:$PATH
+export PATH=$HOME/.local/bin:$HOME/.go/bin:$PATH
 
 
 
